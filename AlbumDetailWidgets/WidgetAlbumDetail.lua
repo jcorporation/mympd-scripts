@@ -1,4 +1,4 @@
--- {"name": "WidgetAlbumDetail", "file": "AlbumDetailWidgets/WidgetAlbumDetail.lua", "version": 1, "desc": "Album details from various providers.", "order":0,"arguments":["AlbumId","Album","AlbumArtist","MUSICBRAINZ_RELEASEGROUPID","MUSICBRAINZ_ALBUMID"]}
+-- {"name": "WidgetAlbumDetail", "file": "AlbumDetailWidgets/WidgetAlbumDetail.lua", "version": 2, "desc": "Album details from various providers.", "order":0,"arguments":["AlbumId","Album","AlbumArtist","MUSICBRAINZ_RELEASEGROUPID","MUSICBRAINZ_ALBUMID"]}
 local response_headers = "Content-type: text/html\r\n"
 
 local provider_TheAudioDB = {
@@ -58,8 +58,8 @@ local provider_LastFM = {
 }
 
 local providers = {
-    provider_LastFM,
-    provider_TheAudioDB
+    provider_TheAudioDB,
+    provider_LastFM
 }
 
 -- Fetch the album details
