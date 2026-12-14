@@ -9,3 +9,7 @@ Lists similar artists for the current track using ListenBrainz Labs. Requires `M
 ## WidgetLastFMsimilarArtists
 
 Lists similar artists from current playing song from Last.fm. Requires an Last.fm API key configured in the variable `lastfm_api_key`.
+
+The Last.fm API is since December 2026 only available for pro users. Existing api keys should still work for scrobbling, but new ones are only available for pro users.
+
+- [Discussion](https://github.com/jcorporation/mympd-scripts/discussions/52)

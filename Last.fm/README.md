@@ -1,6 +1,6 @@
 # Last.fm
 
-Scrobble tracks, send now playing and feedback from myMPD to last.fm.
+Scrobble tracks, send now playing and feedback from myMPD to Last.fm.
 
 ## Create variables
 
@@ -13,7 +13,9 @@ Scrobble tracks, send now playing and feedback from myMPD to last.fm.
 
 You can use the script `Lastfm.lua` with the trigger argument set to `key` to fetch and set the session key. It will asks for your last.fm username and password. Set the variables `lastfm_api_key` and `lastfm_secret` before.
 
-The Last.fm APi is available for everyone. You can get your API key and shared secret from: https://www.last.fm/api
+The Last.fm API is since December 2026 only available for pro users. Existing api keys should still work for scrobbling, but new ones are only available for pro users.
+
+- [Discussion](https://github.com/jcorporation/mympd-scripts/discussions/52)
 
 ## Set triggers for events
 
