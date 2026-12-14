@@ -15,7 +15,7 @@ This scripts are called with following arguments that are referencing the curren
 Get's the album details from various providers. Currently implemented providers are:
 
 - [TheAudioDB](https://www.theaudiodb.com) - Free API
-- [Last.fm](https://www.last.fm/) - API key required. You can get your API key and shared secret from: [https://www.last.fm/api](https://www.last.fm/api)
+- [Last.fm](https://www.last.fm/) - API key required. You can get your API key from: [https://www.last.fm/api](https://www.last.fm/api)
 
 ### Used variables
 
