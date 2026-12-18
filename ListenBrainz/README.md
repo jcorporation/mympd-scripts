@@ -50,3 +50,6 @@ You can send now playing info to ListenBrainz.
 ## Set Pin
 
 Sets the pin to the current song or removes the pin if no uri is provided.
+
+- Create a new script
+  - Import the `ListenBrainzSetPin.lua` script
