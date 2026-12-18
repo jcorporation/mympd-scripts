@@ -1,4 +1,4 @@
--- {"name": "Lastfm", "file": "Last.fm/Lastfm.lua", "version": 12, "desc": "Interface for Last.fm.", "order":0, "arguments":["trigger"]}
+-- {"name": "Lastfm", "file": "Last.fm/Lastfm.lua", "version": 13, "desc": "Interface for Last.fm.", "order":0, "arguments":["trigger"]}
 
 local rc, msg = mympd.check_arguments({ trigger = "notempty" })
 if rc == false then
@@ -205,7 +205,7 @@ if mympd_arguments.trigger == "key" then
         { name = "Password", type = "password", value = "" },
         { name = "trigger",  type = "hidden",   value = "fetchkey" }
     }
-    return mympd.dialog("Get Last.fm key", data, "lastfm")
+    return mympd.dialog("Get Last.fm key", data, "Lastfm")
 end
 
 -- FETCH SESSION KEY
