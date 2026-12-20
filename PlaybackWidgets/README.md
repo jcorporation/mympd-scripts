@@ -2,6 +2,12 @@
 
 This scripts can be used as the backend for widgets in the playback view. They return a http response with html content that is displayed in the widget.
 
+## WidgetAlbumart
+
+Displays the albumart of the current playing song. Clicking on the widget opens the album details view.
+
+Works also as a home screen widget.
+
 ## WidgetListenBrainzSimilarArtists
 
 Lists similar artists for the current track using ListenBrainz Labs. Requires `MUSICBRAINZ_ARTISTID` or `MUSICBRAINZ_ALBUMARTISTID` to be enabled and present; no API key is required.
