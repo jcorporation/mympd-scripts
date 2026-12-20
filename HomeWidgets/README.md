@@ -11,6 +11,15 @@ Lists newest or random albums.
 | entries | Number of albums to list. |
 | view | `random` or `newest` |
 
+## WidgetRecentAlbums
+
+Lists newest or random albums with albumart thumbnails. Clicking on an album opens the album details view.
+
+| ARGUMENT | DESCRIPTION |
+| -------- | ----------- |
+| view | `random` or `newest` |
+| entries | Number of albums to list. |
+
 ## WidgetBatteryIndicator
 
 Reads the battery capacity from the sys filesystem.
