@@ -10,6 +10,7 @@ Lists newest or random albums.
 | -------- | ----------- |
 | entries | Number of albums to list. |
 | view | `random` or `newest` |
+| cover | `true` or `false` |
 
 ## WidgetBatteryIndicator
 

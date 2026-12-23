@@ -1,4 +1,4 @@
--- {"name": "WidgetAlbums", "file": "HomeWidgets/WidgetAlbums.lua", "version": 3, "desc": "Home widget for albums.", "order":0,"arguments":["view|select;newest;random","entries"]}
+-- {"name": "WidgetAlbums", "file": "HomeWidgets/WidgetAlbums.lua", "version": 4, "desc": "Home widget for albums.", "order":0,"arguments":["view|select;newest;random","entries","cover|checkbox"]}
 local headers = "Content-type: text/html\r\n"
 local method
 local options
@@ -40,9 +40,17 @@ rc, result = mympd.api(method, options)
 if rc == 0 then
     for _,data in ipairs(result.data)
     do
-        table.insert(rows, "<div class=\"list-group-item list-group-item-action clickable\" data-href='{\"cmd\":\"gotoAlbum\",\"options\":[\"" .. data.AlbumId .. "\"]}'>" ..
+        if mympd_arguments.cover == true then
+            table.insert(rows, "<div class=\"list-group-item list-group-item-action clickable d-flex align-items-center\" data-href='{\"cmd\":\"gotoAlbum\",\"options\":[" .. data.AlbumId .. "]}'>" ..
+                "<div class=\"pe-none me-2 d-inline-block align-middle\"><svg width=\"32\" height=\"32\" viewBox=\"0 0 1 1\" preserveAspectRatio=\"xMidYMid meet\">" ..
+                "<image href=\"albumart-thumb/" .. mympd.htmlencode(data.AlbumId) .. "\" width=\"1\" height=\"1\" preserveAspectRatio=\"xMidYMid meet\"/></svg></div>" ..
+                "<div class=\"pe-none text-truncate\"><div class=\"text-truncate\">" .. mympd.htmlencode(data.Album) .. "</div><small>" ..
+                mympd.htmlencode(table.concat(data.AlbumArtist, ", ")) .. "</small></div></div>")
+        else
+            table.insert(rows, "<div class=\"list-group-item list-group-item-action clickable\" data-href='{\"cmd\":\"gotoAlbum\",\"options\":[\"" .. data.AlbumId .. "\"]}'>" ..
             mympd.htmlencode(data.Album) .. "<br/><small>" ..
             mympd.htmlencode(table.concat(data.AlbumArtist, ", ")) .. "</small></div>")
+        end
     end
 end
 
